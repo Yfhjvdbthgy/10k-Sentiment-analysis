@@ -1,0 +1,5 @@
+ticker,file,chars,compound,positive,negative,neutral,risk_keyword_count,risk_density
+AAPL,AAPL_risk_factors.txt,21,0.0,0.0,0.0,1.0,1,250.0
+JPM,JPM_risk_factors.txt,115431,-0.9999,0.105,0.126,0.769,345,23.11
+PFE,PFE_risk_factors.txt,616188,1.0,0.134,0.053,0.813,612,7.61
+TSLA,TSLA_risk_factors.txt,83832,1.0,0.132,0.084,0.784,103,8.21
